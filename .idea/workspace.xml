@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="84d73930-20bc-4dc6-8955-a6a271fbfac5" name="Changes" comment="My own webside">
-      <change afterPath="$PROJECT_DIR$/JS/01-Test/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="84d73930-20bc-4dc6-8955-a6a271fbfac5" name="Changes" comment="01 JS">
+      <change beforePath="$PROJECT_DIR$/JS/01-Test/index.html" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -133,6 +132,7 @@
     <MESSAGE value="Flex 6" />
     <MESSAGE value="Flex 7" />
     <MESSAGE value="My own webside" />
-    <option name="LAST_COMMIT_MESSAGE" value="My own webside" />
+    <MESSAGE value="01 JS" />
+    <option name="LAST_COMMIT_MESSAGE" value="01 JS" />
   </component>
 </project>
