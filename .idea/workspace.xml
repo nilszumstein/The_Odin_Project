@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="84d73930-20bc-4dc6-8955-a6a271fbfac5" name="Changes" comment="Flex 7">
-      <change afterPath="$PROJECT_DIR$/javascript-exercises/leranDOM/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/javascript-exercises/leranDOM/index.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/javascript-exercises/leranDOM/style.css" afterDir="false" />
+    <list default="true" id="84d73930-20bc-4dc6-8955-a6a271fbfac5" name="Changes" comment="Fertig Loops und so bei foundatioons js">
+      <change afterPath="$PROJECT_DIR$/javascript-exercises/aufgabeFürDom/1/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/javascript-exercises/aufgabeFürDom/2/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-exercises/foundations/loops_and_arrays/05_leapYears/leapYears.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-exercises/foundations/loops_and_arrays/05_leapYears/leapYears.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-exercises/foundations/loops_and_arrays/05_leapYears/leapYears.spec.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-exercises/foundations/loops_and_arrays/05_leapYears/leapYears.spec.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-exercises/foundations/loops_and_arrays/06_tempConversion/tempConversion.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-exercises/foundations/loops_and_arrays/06_tempConversion/tempConversion.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-exercises/foundations/loops_and_arrays/06_tempConversion/tempConversion.spec.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-exercises/foundations/loops_and_arrays/06_tempConversion/tempConversion.spec.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/javascript-exercises/leranDOM/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-exercises/aufgabeFürDom/1/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/javascript-exercises/leranDOM/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/javascript-exercises/leranDOM/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-exercises/aufgabeFürDom/2/js.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -19,9 +17,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="CSS File" />
         <option value="HTML File" />
         <option value="JavaScript File" />
-        <option value="CSS File" />
       </list>
     </option>
   </component>
@@ -87,11 +85,11 @@
       <recent name="C:\Users\dev\IdeaProjects\The_Odin_Project\Recipes\Immages" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\dev\IdeaProjects\The_Odin_Project\javascript-exercises\aufgabeFürDom\1" />
       <recent name="C:\Users\dev\IdeaProjects\The_Odin_Project\Zwischenspeichern\sachen\sachensachen" />
       <recent name="C:\Users\dev\IdeaProjects\The_Odin_Project\javascript-exercises\foundations\data_types_and_conditionals\03_numberChecker" />
       <recent name="C:\Users\dev\IdeaProjects\The_Odin_Project" />
       <recent name="C:\Users\dev\IdeaProjects\The_Odin_Project\flex\04\images" />
-      <recent name="C:\Users\dev\IdeaProjects\The_Odin_Project\flex\02" />
     </key>
   </component>
   <component name="RunManager">
@@ -141,6 +139,7 @@
     <MESSAGE value="Flex 5" />
     <MESSAGE value="Flex 6" />
     <MESSAGE value="Flex 7" />
-    <option name="LAST_COMMIT_MESSAGE" value="Flex 7" />
+    <MESSAGE value="Fertig Loops und so bei foundatioons js" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fertig Loops und so bei foundatioons js" />
   </component>
 </project>
