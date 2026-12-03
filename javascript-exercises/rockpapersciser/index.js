@@ -1,22 +1,44 @@
-while (true) {
-    console.log("Wir Spielen Jetzt ScherenSteinPapier.")
+let spielerPunkte = 0;
+let botPunkte = 0;
+let spielVorbei = false;
+const ergebnisDiv = document.getElementById("ergebnis");
+const punkteDiv = document.getElementById("punkte");
+const gewinnerDiv = document.getElementById("gewinner");
 
-    console.log("Wähle bitte:\n" +
-        "0: Schere\n" +
-        "1: Stein\n" +
-        "2: Papier\n")
+function playRound(userinput) {
+    if (spielVorbei == true) {
+        return;
+    }
 
-
-    let userinput = prompt();
     let botinput = Math.floor(Math.random() * 3);
 
-    if ((userinput == 0 && botinput == 2) || (userinput == 1 && botinput == 0) || (userinput == 2 && botinput == 1)) {
-        console.log("Du hast gewonnen\n");
-    }
-    if ((userinput == 2 && botinput == 0) || (userinput == 0 && botinput == 1) || (userinput == 1 && botinput == 2)) {
-        console.log("Du hast verloren<n");
-    }
     if (userinput == botinput) {
-        console.log("Du hast ein Unentschieden gemacht.\n");
+        ergebnisDiv.textContent = "Unentschieden.";
+    } else if ((userinput == 0 && botinput == 2) || (userinput == 1 && botinput == 0) || (userinput == 2 && botinput == 1)) {
+        spielerPunkte = spielerPunkte + 1;
+        ergebnisDiv.textContent = "Du hast die Runde gewonnen.";
+    } else {
+        botPunkte = botPunkte + 1;
+        ergebnisDiv.textContent = "Du hast die Runde verloren.";
+    }
+
+    punkteDiv.textContent = "Du: " + spielerPunkte + " | Bot: " + botPunkte;
+
+    if (spielerPunkte == 5) {
+        gewinnerDiv.textContent = "Du hast das Spiel gewonnen!";
+        spielVorbei = true;
+    } else if (botPunkte == 5) {
+        gewinnerDiv.textContent = "Der Bot hat das Spiel gewonnen!";
+        spielVorbei = true;
     }
 }
+
+document.getElementById("schere").addEventListener("click", function () {
+    playRound(0);
+});
+document.getElementById("stein").addEventListener("click", function () {
+    playRound(1);
+});
+document.getElementById("papier").addEventListener("click", function () {
+    playRound(2);
+});
