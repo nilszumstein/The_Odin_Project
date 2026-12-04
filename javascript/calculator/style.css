@@ -1,4 +1,4 @@
-body{
+body {
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -7,7 +7,7 @@ body{
     color: white;
 }
 
-#rechner{
+#rechner {
     border: 5px solid black;
     padding-top: 10px;
     border-radius: 10px;
@@ -15,10 +15,11 @@ body{
     padding-right: 5px;
     padding-bottom: 5px;
 }
+
 #clear,
 #gleich,
 .ziffer,
-.operator{
+.operator {
     boarder: 3px solid black;
     border-radius: 3px;
 }

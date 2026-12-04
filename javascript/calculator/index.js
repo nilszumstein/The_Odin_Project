@@ -122,20 +122,20 @@ function gleichGedrueckt() {
 
 const zifferTasten = document.querySelectorAll(".ziffer");
 for (const taste of zifferTasten) {
-    taste.addEventListener("click", function() {
+    taste.addEventListener("click", function () {
         zifferGedrueckt(taste.textContent);
     });
 }
 
 const operatorTasten = document.querySelectorAll(".operator");
 for (const taste of operatorTasten) {
-    taste.addEventListener("click", function() {
+    taste.addEventListener("click", function () {
         operatorGedrueckt(taste.textContent);
     });
 }
 
 document.getElementById("gleich").addEventListener("click", gleichGedrueckt);
-document.getElementById("clear").addEventListener("click", function() {
+document.getElementById("clear").addEventListener("click", function () {
     alleLoeschen();
     zeigeAn();
 });
