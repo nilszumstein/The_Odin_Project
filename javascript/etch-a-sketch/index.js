@@ -19,7 +19,7 @@ function erstelleRaster(anzahl) {
 }
 
 button.addEventListener("click", function() {
-    let eingabe = prompt("Wie viele Felder pro Seite? (1 bis 100)");
+    let eingabe = prompt("Wie viele Felder pro Seit?");
 
     if (eingabe === null) {
         return;
